@@ -312,3 +312,11 @@ them even more for users who need reduced motion, for example by using `matchMed
 * [Anchors](http://animateplus.com/examples/anchor-scroll/): Anchor scrolling animation using `change()`.
 * [Progress](http://animateplus.com/examples/progress/): Animation progress using `change()`.
 * [Text](http://animateplus.com/examples/text/): Text splitting animation.
+
+---
+
+## Author
+
+**Sunmughan Swamy** — Founder and CEO, [Codeair Software Solutions](https://codeair.tech)
+
+GitHub: https://github.com/sunmughan
